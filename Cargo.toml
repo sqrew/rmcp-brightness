@@ -1,0 +1,21 @@
+[package]
+name = "rmcp-brightness"
+version = "0.1.0"
+edition = "2021"
+description = "MCP server for screen brightness control (Linux/Windows)"
+license = "MIT"
+repository = "https://github.com/sqrew/rmcp-brightness"
+keywords = ["mcp", "brightness", "backlight", "rmcp", "display"]
+categories = ["api-bindings", "hardware-support"]
+
+[dependencies]
+rmcp = { version = "0.12", features = ["server", "transport-io"] }
+tokio = { version = "1", features = ["full"] }
+brightness = "0.5"
+futures = "0.3"
+serde_json = "1.0"
+schemars = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+anyhow = "1.0"
